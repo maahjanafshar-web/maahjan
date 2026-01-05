@@ -1,0 +1,38 @@
+﻿@using Koosha.Dto
+@model OrderDto
+
+
+
+
+
+
+
+<div class="card">
+	<div class="card-body">
+		<h4 class="card-title">افزودن  </h4>
+		<form class="needs-validation" method="post" novalidate>
+			<div class="form-row">
+				
+
+				<div class="form-group">
+					<label for="validationTooltip02"> کاربر</label>
+					<select asp-for="UserId" class="form-control">
+						@foreach (var item in Model.Users)
+						{
+							<option value="@item.Id">@item.Name - @item.PhoneNumber</option>
+						}
+					</select>
+				</div>
+
+				<div class="col-md-2 mb-1">
+
+
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+
+				<button class="btn btn-primary" type="submit">ثبت فرم</button>
+		</form>
+	</div>
+</div>

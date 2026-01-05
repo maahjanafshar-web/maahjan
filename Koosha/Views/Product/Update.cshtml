@@ -1,0 +1,63 @@
+﻿@using Koosha.Dto
+@model ProductDto
+
+<div class="card">
+	<div class="card-body">
+		<h4 class="card-title">ویرایش محصول </h4>
+		<form class="needs-validation" method="post" novalidate>
+			<input asp-for="Id" hidden />
+			<div class="form-row">
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip01">نام</label>
+					<input type="text" class="form-control" id="validationTooltip01" placeholder="نام" asp-for="Name" required>
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip02">قیمت</label>
+					<input type="text" class="form-control" id="validationTooltip02" placeholder="قیمت" asp-for="Price" required>
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip02">تعداد</label>
+					<input type="text" class="form-control" id="validationTooltip02" placeholder="تعداد" asp-for="Count" required>
+
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip02">توضیحات</label>
+					<input type="text" class="form-control" id="validationTooltip02" placeholder="توضیحات" asp-for="Description" required>
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+
+				<div class="form-group">
+					<label for="validationTooltip02">دسته بندی</label>
+					<select asp-for="CategoryId" class="form-control">
+						@foreach (var item in Model.Categories)
+						{
+							<option value="@item.Id">@item.Name</option>
+						}
+					</select>
+				</div>
+
+				<div class="col-md-2 mb-1">
+
+
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+
+				<button class="btn btn-primary" type="submit">ثبت فرم</button>
+		</form>
+	</div>
+</div>

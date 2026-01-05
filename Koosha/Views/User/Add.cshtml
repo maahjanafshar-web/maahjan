@@ -1,0 +1,43 @@
+﻿@using Koosha.Dto
+@model UserDto
+
+
+
+
+
+
+<div class="card">
+	<div class="card-body">
+		<h4 class="card-title"> افزودن کاربر جدید  </h4>
+		<form method="post" class="needs-validation" novalidate>
+			<div class="form-row">
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip01">نام</label>
+					<input type="text" class="form-control" id="validationTooltip01" placeholder="نام" asp-for="Name" required>
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip02">شماره تماس</label>
+					<input type="text" class="form-control" id="validationTooltip02" placeholder=" شماره تماس" asp-for="PhoneNumber" required>
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+
+				</div>
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip01">ایمیل</label>
+					<input type="text" class="form-control" id="validationTooltip01" placeholder="ایمیل" asp-for="Email" required>
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+
+				<button class="btn btn-primary" type="submit">ثبت </button>
+		</form>
+	</div>
+</div>
+
+
+

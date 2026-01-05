@@ -1,0 +1,28 @@
+﻿@using Koosha.Dto
+@model WalletDto
+
+
+
+
+
+
+<div class="card">
+	<div class="card-body">
+		<h4 class="card-title">موجودی کیف پول : @Model.Amount.ToString("N0")تومان</h4>
+		<form method="post" class="needs-validation" novalidate>
+			<div class="form-row">
+				<div class="col-md-4 mb-3">
+					<label for="validationTooltip01">شارژ کیف پول</label>
+					<input type="text" class="form-control" id="validationTooltip01" placeholder="شارژ کیف پول" asp-for="Amount" required>
+					<div class="valid-tooltip">
+						صحیح است!
+					</div>
+				</div>
+
+
+
+				<button class="btn btn-primary" type="submit">ثبت فرم</button>
+		</form>
+	</div>
+</div>
+

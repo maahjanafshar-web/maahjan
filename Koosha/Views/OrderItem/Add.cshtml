@@ -1,0 +1,133 @@
+﻿@using Koosha.Dto
+@model OrderItemDto
+
+
+
+
+        <h3 class=" card-title">سفارشات</h3>
+        <br />
+
+        <form  method="post">
+
+            
+
+                <input asp-for="OrderId " hidden/>
+  
+                   
+                     <label>تعداد :</label>
+                    <input asp-for="Count" />
+                    <br />
+                    <br />
+
+                     <label>اطلاعات محصول :</label>
+                    <select asp-for="ProductId" >
+
+                        @foreach (var item in Model.Products)
+                        {
+                    <option value="@item.Id"> @item.Name - @item.Count عدد- @item.Price.ToString("N0") تومان</option>
+                            
+
+                        }
+
+                    </select>
+                    <br />
+                    <br />
+
+                    <button class="btn btn-primary">ثبت فرم</button>
+
+
+
+        </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>

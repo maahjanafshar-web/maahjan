@@ -1,0 +1,107 @@
+﻿@using Koosha.Dto
+@model List<TransactionHistoryDto>
+
+
+<div class="container">
+
+    <h2> لیست تراکنش ها</h2>
+
+
+    <br /><br />
+
+
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+
+                <th>کاربر</th>
+                <th>مقدار</th>
+                <th>عملیات</th>
+                <th> تاریخ </th>
+
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                if (item.Amount < 0)
+                {
+                    <tr style="background-color:hotpink">
+
+                        <td>@item.UsersName</td>
+                        <td>@item.Amount.ToString("N0")تومان</td>
+                        <td>@item.Description</td>
+                        <td>@item.CreationDate</td>
+                    </tr>
+                }
+
+
+
+
+                else
+                {
+
+                    <tr style="background-color:greenyellow">
+
+                        <td>@item.UsersName</td>
+                        <td>+@item.Amount.ToString("N0")تومان</td>
+                        <td>@item.Description</td>
+                        <td>@item.CreationDate</td>
+                    </tr>
+
+                }
+            }
+
+        </tbody>
+
+    </table>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
